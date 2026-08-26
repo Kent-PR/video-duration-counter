@@ -17,8 +17,8 @@
 ## Быстрый старт
 
 ```
-git clone https://github.com/<ваш_логин>/<название_репозитория>.git
-cd <название_репозитория>
+git clone https://github.com/Kent-PR/video-duration-counter.git
+cd video-duration-counter
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
