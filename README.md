@@ -38,26 +38,6 @@ python video_duration.py
 
 Поиск ведётся только в самой указанной папке, без вложенных подпапок.
 
-## Как выложить на GitHub
-
-1. В корне этой папки выполните:
-
-   ```
-   git init
-   git add .
-   git commit -m "Initial commit: video duration counter"
-   ```
-
-2. Создайте пустой репозиторий на github.com (без README, .gitignore и лицензии —
-   они уже создаются вручную здесь при необходимости).
-3. Свяжите локальный репозиторий с удалённым и запушьте:
-
-   ```
-   git branch -M main
-   git remote add origin https://github.com/<ваш_логин>/<название_репозитория>.git
-   git push -u origin main
-   ```
-
 ## Примечание
 
 Длительность видео определяется через `moviepy`, которая использует ffmpeg
